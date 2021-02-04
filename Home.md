@@ -13,7 +13,7 @@ We are all here to research. There is no research without communication, helping
 
 Here is a guide on savio - https://docs-research-it.berkeley.edu/services/high-performance-computing/user-guide/
 
-We will start with the basics of how to keep your environment workable - the environment for your savio home, not your living home - *I ain’t Marie Kondo*
+We will walk through the basics of how to keep your environment workable - the environment for your savio home, not your living home - *I ain’t Marie Kondo*
 
 If you don’t want these basics then get back to work after reading *(ii) Using savio*
 
