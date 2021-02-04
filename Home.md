@@ -23,7 +23,7 @@ If you don’t want these basics then get back to work after reading *(ii) Using
 
 **ii) Using savio**
 
-Most of this is covered on the lab wiki (https://osf.io/mdfzt/wiki/Getting%20Started%20on%20Savio/) and savio guide, but I will repeat it for personal satisfaction. Savio cluster is divided into three things :
+Most of this is covered on the sudmantlab wiki and savio guide, but I will repeat it for personal satisfaction. Savio cluster is divided into three things :
 
  1. Login nodes - ln001,ln002,ln003 : for logging in and submitting jobs and viewing files
  2. Transfer node - dtn : transferring files remotely
